@@ -109,7 +109,7 @@ The files can be downloaded without an account, but **no licence is stated with 
 - **An empty feed usually means no warnings.** Several countries had none when checked.
 - **Retired feed.** The Europe-wide RSS feed is now only a notice. It points to an Atom version for all of Europe, but that address returned "not found". Use the MeteoGate API with `ALL` instead.
 - **Data feed vs viewer.** The map at https://meteoalarm.org/ is a viewer, not the data feed.
-- **National feeds.** Some national services publish more detail, or more hazards, in their own feeds. Those get their own entries as they are added, such as [DWD](../germany/dwd-warnings.md), [MET Norway](../norway/met-alerts.md) and [NVE](../norway/nve-warnings.md).
+- **National feeds.** Some national services publish more detail, or more hazards, in their own feeds. Those get their own entries as they are added, such as [DWD](../germany/dwd-warnings.md), [the Met Office](../uk/metoffice-warnings.md), [MET Norway](../norway/met-alerts.md) and [NVE](../norway/nve-warnings.md).
 - **Checked against live data:** 22 December 2026 (all 39 Atom feeds and the MeteoGate API). The MQTT streams were not tested.
 
 ---

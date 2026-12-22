@@ -22,7 +22,7 @@ This section is new. Entries are added once each feed has been checked against i
 
 - Alerts written or reissued by private companies acting on their own
 - Warning maps, web pages, images, or apps with no downloadable feed
-- Feeds that carry only a headline or free text, with no separate fields for the event, area, and times. Space weather alerts are an exception: official feeds put these details in the text, but in a consistent layout that software can read.
+- Feeds that carry only a headline or free text, with no separate fields for the event, area, and times. Official feeds that put these details in the text, but in a consistent layout that software can read, can still be included. Space weather alerts are the main example.
 - Feeds that need payment, a contract, or approval beyond simple registration
 - Feeds that cover **only** non-natural hazards, such as law enforcement, civil danger, missing persons, or hazardous materials. These alerts can still appear inside an all-hazards system.
 - **Forecast products used to prepare warnings**, and hurricane or typhoon forecast tracks and cones — see the [tropical cyclone section](https://github.com/KnownStormChaser/master-weather-model-list/blob/main/models/tropical_cyclone_models/README.md) of the Master Weather Model List
@@ -56,6 +56,11 @@ This section is new. Entries are added once each feed has been checked against i
 | [MET Norway Weather Alerts](./norway/met-alerts.md) | MET Norway | Norway and nearby seas (weather) | CAP 1.2 XML + RSS index / GeoJSON | Open (no account) | NLOD 2.0 and CC BY 4.0 |
 | [NVE Warnings](./norway/nve-warnings.md) | NVE | Norway (floods, landslides, avalanches) | CAP 1.2 XML + RSS index / JSON / XML | Open (no account) | NLOD |
 | [Norwegian National Seismic Network](./norway/nnsn-earthquakes.md) | University of Bergen | Norway and nearby (earthquakes) | Text / QuakeML | Open (no account) | Not stated |
+| [Met Office Weather Warnings](./uk/metoffice-warnings.md) | Met Office | UK (weather) | Atom index + GeoJSON | Open with registration | Met Office Weather DataHub terms |
+| [Environment Agency Flood Warnings](./uk/ea-floods.md) | Environment Agency | England (floods) | CAP 1.2 XML + Atom index / JSON / CSV | Open (no account) | OGL v3.0 (JSON) / CC BY 4.0 (CAP) |
+| [Natural Resources Wales Flood Warnings](./uk/nrw-floods.md) | Natural Resources Wales | Wales (floods) | JSON | Open with registration | OGL |
+| [UK Emergency Alerts](./uk/govuk-emergency-alerts.md) | UK government and other public bodies | UK (all hazards) | Atom | Open (no account) | OGL v3.0 |
+| [BGS Earthquakes](./uk/bgs-earthquakes.md) | British Geological Survey | UK and nearby, plus large events worldwide (earthquakes) | RSS with coordinates / KML | Open (no account) | OGL |
 | [National Weather Service](./usa/nws-alerts.md) | NOAA / NWS | USA (weather, plus some other hazards) | GeoJSON / CAP 1.2 XML / Atom | Open (no account) | Public domain |
 | [NOAA Tsunami Warning Centers](./usa/noaa-tsunami.md) | NOAA / NWS | USA, Canada, Pacific, and Caribbean (tsunamis) | CAP 1.2 XML + Atom index | Open (no account) | Public domain |
 | [USGS Earthquake Feeds](./usa/usgs-earthquakes.md) | USGS | Global (earthquakes) | GeoJSON / Atom / CSV / KML / QuakeML | Open (no account) | Public domain |
@@ -95,6 +100,8 @@ alerts/
                       BGR and GFZ GEOFON (earthquakes)
     norway/         — MET Norway (weather), NVE (floods, landslides, avalanches),
                       University of Bergen (earthquakes)
+    uk/             — Met Office (weather), Environment Agency and Natural Resources Wales (floods),
+                      GOV.UK (all hazards), BGS (earthquakes)
     usa/            — NWS (weather), NOAA (tsunamis, space weather), USGS (earthquakes, volcanoes),
                       Avalanche.org (avalanches)
   eu/               — official multi-country European feeds (MeteoAlarm)
@@ -111,6 +118,8 @@ These were checked but do not have entries:
 - **FEMA IPAWS (USA)** — the US national all-hazards alerting system. Its live All-Hazards Information Feed is free but **approval-gated**: users must register and be granted access. FEMA also publishes an open [archive of IPAWS alerts](https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1) from June 2012 onward, but with a 24-hour delay, so it is useful for research and not for current alerts.
 - **ShakeAlert (USA)** — the USGS earthquake early warning system for the West Coast. Its data stream needs a signed licence agreement with USGS.
 - **NINA / MoWaS (Germany)** — the national civil protection warning system. The website behind the NINA app, warnung.bund.de, has JSON files that many projects use, but the responsible agency (BBK) has said that they are not a public API. Redistributing MoWaS warnings needs an agreement with BBK. The weather and flood warnings that NINA shows are available from [DWD](./germany/dwd-warnings.md) and [LHP](./germany/lhp-flood-warnings.md).
+- **SEPA flood warnings (Scotland)** — the Scottish Environment Protection Agency's Floodline site has an [RSS feed](https://floodline.sepa.org.uk/feed/), but it is not documented, no licence was found, and it was empty when checked. Other users report that it has no coordinates. Developers can use a separate API with a key from SEPA, but no public sign-up page was found.
+- **Scottish Avalanche Information Service** — its [RSS feed](https://www.sais.gov.uk/rss) only links to each day's report, with no danger levels. No documented data feed was found.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

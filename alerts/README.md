@@ -48,6 +48,11 @@ This section is new. Entries are added once each feed has been checked against i
 | [Earthquakes Canada](./canada/nrcan-earthquakes.md) | NRCan | Canada and nearby (earthquakes) | Atom / text / QuakeML | Open (no account) | Not stated |
 | [Avalanche Canada](./canada/avalanche-canada.md) | Avalanche Canada, Parks Canada, Kananaskis, Avalanche Québec | Canada (avalanches) | JSON / GeoJSON | Open (no account) | No open licence; public safety, education, and research use |
 | [Space Weather Canada](./canada/nrcan-space-weather.md) | NRCan | Canada (space weather) | Atom | Open (no account) | Not stated |
+| [DWD Weather Warnings](./germany/dwd-warnings.md) | DWD | Germany (weather) | CAP 1.2 XML (ZIP) + RSS / Atom index | Open (no account) | GeoNutzV (effectively CC BY 4.0) |
+| [LHP Flood Warnings](./germany/lhp-flood-warnings.md) | German federal states | Germany (river floods) | GeoJSON / JSON / XML | Open (no account) | CC BY 4.0 |
+| [Avalanche Warning Service Bavaria](./germany/bavaria-avalanche.md) | Lawinenwarndienst Bayern | Bavarian Alps, Germany (avalanches) | CAAML v6 (JSON / XML) | Open (no account) | CC BY 4.0 |
+| [BGR Earthquakes](./germany/bgr-earthquakes.md) | BGR | Germany and nearby (earthquakes) | Text / QuakeML | Open (no account) | Not stated for this service |
+| [GEOFON Earthquakes](./germany/geofon-earthquakes.md) | GFZ | Global (earthquakes) | GeoJSON / RSS / text / QuakeML | Open (no account) | CC BY 4.0 |
 | [MET Norway Weather Alerts](./norway/met-alerts.md) | MET Norway | Norway and nearby seas (weather) | CAP 1.2 XML + RSS index / GeoJSON | Open (no account) | NLOD 2.0 and CC BY 4.0 |
 | [NVE Warnings](./norway/nve-warnings.md) | NVE | Norway (floods, landslides, avalanches) | CAP 1.2 XML + RSS index / JSON / XML | Open (no account) | NLOD |
 | [Norwegian National Seismic Network](./norway/nnsn-earthquakes.md) | University of Bergen | Norway and nearby (earthquakes) | Text / QuakeML | Open (no account) | Not stated |
@@ -86,6 +91,8 @@ alerts/
   <country>/        — a country's official feeds
     canada/         — ECCC (weather), Alert Ready (all hazards), NRCan (earthquakes,
                       space weather), Avalanche Canada (avalanches), British Columbia (evacuations)
+    germany/        — DWD (weather), LHP (river floods), Lawinenwarndienst Bayern (avalanches),
+                      BGR and GFZ GEOFON (earthquakes)
     norway/         — MET Norway (weather), NVE (floods, landslides, avalanches),
                       University of Bergen (earthquakes)
     usa/            — NWS (weather), NOAA (tsunamis, space weather), USGS (earthquakes, volcanoes),
@@ -103,6 +110,7 @@ These were checked but do not have entries:
 
 - **FEMA IPAWS (USA)** — the US national all-hazards alerting system. Its live All-Hazards Information Feed is free but **approval-gated**: users must register and be granted access. FEMA also publishes an open [archive of IPAWS alerts](https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1) from June 2012 onward, but with a 24-hour delay, so it is useful for research and not for current alerts.
 - **ShakeAlert (USA)** — the USGS earthquake early warning system for the West Coast. Its data stream needs a signed licence agreement with USGS.
+- **NINA / MoWaS (Germany)** — the national civil protection warning system. The website behind the NINA app, warnung.bund.de, has JSON files that many projects use, but the responsible agency (BBK) has said that they are not a public API. Redistributing MoWaS warnings needs an agreement with BBK. The weather and flood warnings that NINA shows are available from [DWD](./germany/dwd-warnings.md) and [LHP](./germany/lhp-flood-warnings.md).
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

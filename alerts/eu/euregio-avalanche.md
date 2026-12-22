@@ -20,7 +20,7 @@ This is an **official feed shared by several authorities**. For the other Italia
 - **Alert types:** Daily avalanche bulletin with danger levels
 - **Level or colour system:** European Avalanche Danger Scale: `low`, `moderate`, `considerable`, `high`, `very_high`
 - **Typical lead time:** Published at about 17:00 local time, valid for the next 24 hours
-- **Not included:** The other Austrian states
+- **Not included:** The other Austrian states (see [Austrian avalanche bulletins](../austria/avalanche-bulletins.md))
 
 ---
 

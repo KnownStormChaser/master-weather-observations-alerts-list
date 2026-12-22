@@ -43,6 +43,9 @@ This section is new. Entries are added once each feed has been checked against i
 |---|---|---|---|---|---|
 | [MeteoAlarm](./eu/meteoalarm.md) | National weather services; run by EUMETNET / GeoSphere Austria | Europe, 39 countries (weather) | CAP 1.2 XML + Atom index / GeoJSON | Open (no account) | Equivalent to CC BY 4.0, with extra redistribution conditions |
 | [Euregio Avalanche Bulletin](./eu/euregio-avalanche.md) | Avalanche services of Tyrol, Carinthia, South Tyrol, and Trentino | Western and southern Austria, northern Italy (avalanches) | CAAML v6 (JSON / XML) | Open (no account) | CC BY 4.0 |
+| [GeoSphere Austria Weather Warnings](./austria/geosphere-warnings.md) | GeoSphere Austria | Austria (weather) | GeoJSON | Open (no account) | CC BY 4.0 |
+| [eHYD River Levels](./austria/ehyd-river-levels.md) | Federal states; run by the federal ministry (BMLUK) | Austria (flood stages) | GeoJSON / GML | Open (no account) | CC BY 4.0 |
+| [Austrian Avalanche Bulletins](./austria/avalanche-bulletins.md) | Avalanche services of five states | Austria, except Tyrol and Carinthia (avalanches) | CAAML v6 (JSON / XML) | Open (no account) | Not stated |
 | [Environment Canada](./canada/eccc-alerts.md) | ECCC | Canada (weather) | CAP 1.2 XML / GeoJSON | Open (no account) | ECCC Data Services End-use Licence |
 | [Alert Ready (NAAD System)](./canada/alert-ready.md) | Federal, provincial, territorial, and local authorities; run by Pelmorex | Canada (all hazards) | CAP 1.2 XML + Atom index | Open (no account) | None stated |
 | [BC Evacuation Orders and Alerts](./canada/bc-evacuations.md) | Local governments and First Nations; run by the Government of British Columbia | British Columbia, Canada (evacuations) | GeoJSON / JSON / GML / KML | Open (no account) | Open Government Licence - British Columbia |
@@ -101,6 +104,8 @@ Entries are organized by the issuing country or organization:
 ```
 alerts/
   <country>/        — a country's official feeds
+    austria/        — GeoSphere Austria (weather), eHYD (flood stages),
+                      state avalanche services (avalanches)
     canada/         — ECCC (weather), Alert Ready (all hazards), NRCan (earthquakes,
                       space weather), Avalanche Canada (avalanches), British Columbia (evacuations)
     germany/        — DWD (weather), LHP (river floods), Lawinenwarndienst Bayern (avalanches),
@@ -134,6 +139,9 @@ These were checked but do not have entries:
 - **Volcano alert levels (Italy)** — the Civil Protection Department shows the levels for Etna, Stromboli, Vulcano, Vesuvius, and Campi Flegrei on a [web map](https://mappe.protezionecivile.gov.it/it/mappe-e-dashboard-rischi/mappa-livelli-di-allerta-vulcani-italia/), and INGV publishes its aviation notices (VONA) for Etna and Stromboli as web pages and PDFs. No data feed was found for either.
 - **Tsunami alerts (Italy)** — INGV's tsunami alert centre (CAT-INGV) sends its alerts to the authorities and does not publish them live. No feed was found.
 - **IT-alert (Italy)** — the national system that sends public alerts to phones. Official documents plan an open data archive of its messages, but no working public feed was found.
+- **GeoSphere earthquakes (Austria)** — GeoSphere Austria shows recent earthquakes on [its website](https://geosphere.at/en/maps/current-earthquakes/earthquakes-maps-and-lists), but its open data site has no earthquake dataset.
+- **Flood warnings (Austria)** — shown on the [eHYD map](https://ehyd.gv.at/), but not in its open data service. The site does not allow other downloads. [River levels with flood stages](./austria/ehyd-river-levels.md) are open.
+- **AT-Alert (Austria)** — the national system that sends public alerts to phones. No public feed was found.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

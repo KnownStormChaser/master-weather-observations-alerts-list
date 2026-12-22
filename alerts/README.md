@@ -48,6 +48,9 @@ This section is new. Entries are added once each feed has been checked against i
 | [Earthquakes Canada](./canada/nrcan-earthquakes.md) | NRCan | Canada and nearby (earthquakes) | Atom / text / QuakeML | Open (no account) | Not stated |
 | [Avalanche Canada](./canada/avalanche-canada.md) | Avalanche Canada, Parks Canada, Kananaskis, Avalanche Québec | Canada (avalanches) | JSON / GeoJSON | Open (no account) | No open licence; public safety, education, and research use |
 | [Space Weather Canada](./canada/nrcan-space-weather.md) | NRCan | Canada (space weather) | Atom | Open (no account) | Not stated |
+| [MET Norway Weather Alerts](./norway/met-alerts.md) | MET Norway | Norway and nearby seas (weather) | CAP 1.2 XML + RSS index / GeoJSON | Open (no account) | NLOD 2.0 and CC BY 4.0 |
+| [NVE Warnings](./norway/nve-warnings.md) | NVE | Norway (floods, landslides, avalanches) | CAP 1.2 XML + RSS index / JSON / XML | Open (no account) | NLOD |
+| [Norwegian National Seismic Network](./norway/nnsn-earthquakes.md) | University of Bergen | Norway and nearby (earthquakes) | Text / QuakeML | Open (no account) | Not stated |
 | [National Weather Service](./usa/nws-alerts.md) | NOAA / NWS | USA (weather, plus some other hazards) | GeoJSON / CAP 1.2 XML / Atom | Open (no account) | Public domain |
 | [NOAA Tsunami Warning Centers](./usa/noaa-tsunami.md) | NOAA / NWS | USA, Canada, Pacific, and Caribbean (tsunamis) | CAP 1.2 XML + Atom index | Open (no account) | Public domain |
 | [USGS Earthquake Feeds](./usa/usgs-earthquakes.md) | USGS | Global (earthquakes) | GeoJSON / Atom / CSV / KML / QuakeML | Open (no account) | Public domain |
@@ -83,6 +86,8 @@ alerts/
   <country>/        — a country's official feeds
     canada/         — ECCC (weather), Alert Ready (all hazards), NRCan (earthquakes,
                       space weather), Avalanche Canada (avalanches), British Columbia (evacuations)
+    norway/         — MET Norway (weather), NVE (floods, landslides, avalanches),
+                      University of Bergen (earthquakes)
     usa/            — NWS (weather), NOAA (tsunamis, space weather), USGS (earthquakes, volcanoes),
                       Avalanche.org (avalanches)
   eu/               — official multi-country European feeds (MeteoAlarm)

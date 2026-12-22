@@ -52,6 +52,11 @@ This section is new. Entries are added once each feed has been checked against i
 | [Earthquakes Canada](./canada/nrcan-earthquakes.md) | NRCan | Canada and nearby (earthquakes) | Atom / text / QuakeML | Open (no account) | Not stated |
 | [Avalanche Canada](./canada/avalanche-canada.md) | Avalanche Canada, Parks Canada, Kananaskis, Avalanche Québec | Canada (avalanches) | JSON / GeoJSON | Open (no account) | No open licence; public safety, education, and research use |
 | [Space Weather Canada](./canada/nrcan-space-weather.md) | NRCan | Canada (space weather) | Atom | Open (no account) | Not stated |
+| [Météo-France Vigilance](./france/meteofrance-vigilance.md) | Météo-France | France, New Caledonia, and French Polynesia (weather, floods, avalanches) | JSON | Open (no account) for files; registration for the API | Licence Ouverte 2.0 |
+| [Météo-France Avalanche Bulletins](./france/meteofrance-avalanche.md) | Météo-France | French Alps, Pyrenees, and Corsica (avalanches) | XML / PDF | Open with registration | Licence Ouverte 2.0 |
+| [Météo des forêts](./france/meteofrance-forest-fire.md) | Météo-France | France (forest fire danger, summer) | CSV / JSON | Open with registration | Licence Ouverte 2.0 |
+| [Vigicrues Flood Warnings](./france/vigicrues.md) | Vigicrues network | France (river floods) | GeoJSON / JSON / RSS | Open (no account) | Licence Ouverte 2.0 |
+| [BCSF-Rénass Earthquakes](./france/bcsf-renass-earthquakes.md) | BCSF-Rénass | France and its overseas territories, plus larger events worldwide (earthquakes) | GeoJSON / text / QuakeML | Open (no account) | CC BY 4.0 |
 | [DWD Weather Warnings](./germany/dwd-warnings.md) | DWD | Germany (weather) | CAP 1.2 XML (ZIP) + RSS / Atom index | Open (no account) | GeoNutzV (effectively CC BY 4.0) |
 | [LHP Flood Warnings](./germany/lhp-flood-warnings.md) | German federal states | Germany (river floods) | GeoJSON / JSON / XML | Open (no account) | CC BY 4.0 |
 | [Avalanche Warning Service Bavaria](./germany/bavaria-avalanche.md) | Lawinenwarndienst Bayern | Bavarian Alps, Germany (avalanches) | CAAML v6 (JSON / XML) | Open (no account) | CC BY 4.0 |
@@ -111,6 +116,8 @@ alerts/
                       state avalanche services (avalanches)
     canada/         — ECCC (weather), Alert Ready (all hazards), NRCan (earthquakes,
                       space weather), Avalanche Canada (avalanches), British Columbia (evacuations)
+    france/         — Météo-France (weather, avalanches, forest fires), Vigicrues (floods),
+                      BCSF-Rénass (earthquakes)
     germany/        — DWD (weather), LHP (river floods), Lawinenwarndienst Bayern (avalanches),
                       BGR and GFZ GEOFON (earthquakes)
     iceland/        — Icelandic Met Office (weather and landslides, volcanoes, earthquakes)
@@ -148,6 +155,9 @@ These were checked but do not have entries:
 - **AT-Alert (Austria)** — the national system that sends public alerts to phones. No public feed was found.
 - **MeteoSwiss weather warnings (Switzerland)** — not part of MeteoSwiss's [open data](https://opendatadocs.meteoswiss.ch/), and not on its roadmap in December 2026. The warnings are available through [MeteoAlarm](./eu/meteoalarm.md).
 - **Alertswiss (Switzerland)** — the national system for all public alerts. Its [website](https://www.alert.swiss/) loads alerts from a JSON file, but this is not documented as a public data feed. The government plans to open the alerts to others in a CAP format, [CAP Suisse](https://www.babs.admin.ch/de/polyalert-de), by 2027.
+- **FR-Alert (France)** — the national system that sends public alerts to phones. Its [website](https://fr-alert.gouv.fr/les-alertes) lists past and current alerts and has an export button, but no documented data feed or licence was found.
+- **Tsunami alerts (France)** — the national centre, CENALT, sends its alerts to the authorities and lists them on [its website](https://www.info-tsunami.fr/). No data feed was found.
+- **Volcano alert levels (France)** — the volcano observatories of Réunion, Guadeloupe, and Martinique publish bulletins as web pages and PDFs. No data feed was found.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

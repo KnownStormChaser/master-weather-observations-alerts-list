@@ -20,7 +20,7 @@ No meteorology background is required to use this repository.
 |---|---|---|
 | [**Radar**](./radar/README.md) | Weather-radar networks and composites with downloadable gridded or single-site data | 17 entries |
 | [**Satellites**](./satellites/README.md) | Operational weather satellites with downloadable Level 1 or Level 2 data | 6 entries |
-| [**Alerts**](./alerts/README.md) | Official alerts for weather and other natural hazards (earthquakes, tsunamis, volcanoes, avalanches, space weather, and more), and all-hazards public alerting systems | 39 entries |
+| [**Alerts**](./alerts/README.md) | Official alerts for weather and other natural hazards (earthquakes, tsunamis, volcanoes, avalanches, space weather, and more), and all-hazards public alerting systems | 44 entries |
 
 Each section has its own README with an index of its entries and its detailed scope rules.
 

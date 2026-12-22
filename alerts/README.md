@@ -42,6 +42,7 @@ This section is new. Entries are added once each feed has been checked against i
 | Feed | Issuer | Coverage | Format | Access | Licence |
 |---|---|---|---|---|---|
 | [MeteoAlarm](./eu/meteoalarm.md) | National weather services; run by EUMETNET / GeoSphere Austria | Europe, 39 countries (weather) | CAP 1.2 XML + Atom index / GeoJSON | Open (no account) | Equivalent to CC BY 4.0, with extra redistribution conditions |
+| [Euregio Avalanche Bulletin](./eu/euregio-avalanche.md) | Avalanche services of Tyrol, Carinthia, South Tyrol, and Trentino | Western and southern Austria, northern Italy (avalanches) | CAAML v6 (JSON / XML) | Open (no account) | CC BY 4.0 |
 | [Environment Canada](./canada/eccc-alerts.md) | ECCC | Canada (weather) | CAP 1.2 XML / GeoJSON | Open (no account) | ECCC Data Services End-use Licence |
 | [Alert Ready (NAAD System)](./canada/alert-ready.md) | Federal, provincial, territorial, and local authorities; run by Pelmorex | Canada (all hazards) | CAP 1.2 XML + Atom index | Open (no account) | None stated |
 | [BC Evacuation Orders and Alerts](./canada/bc-evacuations.md) | Local governments and First Nations; run by the Government of British Columbia | British Columbia, Canada (evacuations) | GeoJSON / JSON / GML / KML | Open (no account) | Open Government Licence - British Columbia |
@@ -56,6 +57,9 @@ This section is new. Entries are added once each feed has been checked against i
 | [Icelandic Met Office Alerts](./iceland/imo-alerts.md) | IMO | Iceland (weather, landslides) | CAP 1.2 XML + RSS index / JSON | Open (no account) | CC BY 4.0 |
 | [Icelandic Volcano Alert Levels](./iceland/imo-volcanoes.md) | IMO | Iceland (volcanoes) | JSON | Open (no account) | CC BY 4.0 |
 | [Icelandic Met Office Earthquakes](./iceland/imo-earthquakes.md) | IMO | Iceland and nearby (earthquakes) | GeoJSON / CSV | Open (no account) | CC BY 4.0 |
+| [Italian Civil Protection Alerts](./italy/dpc-alerts.md) | Regional alert centres; run by the Dipartimento della Protezione Civile | Italy (floods, landslides, thunderstorms) | GeoJSON / CAP 1.2 XML (ZIP) / shapefile | Open (no account) | CC BY 4.0 |
+| [INGV Earthquakes](./italy/ingv-earthquakes.md) | INGV | Italy and nearby, plus larger events worldwide (earthquakes) | GeoJSON / text / QuakeML | Open (no account) | CC BY 4.0 |
+| [AINEVA Avalanche Bulletins](./italy/aineva-avalanche.md) | Regional avalanche services; run by AINEVA | Six regions of Italy (avalanches) | CAAML v6 (JSON / XML) | Open (no account) | CC BY 4.0 |
 | [MET Norway Weather Alerts](./norway/met-alerts.md) | MET Norway | Norway and nearby seas (weather) | CAP 1.2 XML + RSS index / GeoJSON | Open (no account) | NLOD 2.0 and CC BY 4.0 |
 | [NVE Warnings](./norway/nve-warnings.md) | NVE | Norway (floods, landslides, avalanches) | CAP 1.2 XML + RSS index / JSON / XML | Open (no account) | NLOD |
 | [Norwegian National Seismic Network](./norway/nnsn-earthquakes.md) | University of Bergen | Norway and nearby (earthquakes) | Text / QuakeML | Open (no account) | Not stated |
@@ -102,13 +106,15 @@ alerts/
     germany/        — DWD (weather), LHP (river floods), Lawinenwarndienst Bayern (avalanches),
                       BGR and GFZ GEOFON (earthquakes)
     iceland/        — Icelandic Met Office (weather and landslides, volcanoes, earthquakes)
+    italy/          — Civil Protection Department (floods, landslides, thunderstorms),
+                      INGV (earthquakes), AINEVA (avalanches)
     norway/         — MET Norway (weather), NVE (floods, landslides, avalanches),
                       University of Bergen (earthquakes)
     uk/             — Met Office (weather), Environment Agency and Natural Resources Wales (floods),
                       GOV.UK (all hazards), BGS (earthquakes)
     usa/            — NWS (weather), NOAA (tsunamis, space weather), USGS (earthquakes, volcanoes),
                       Avalanche.org (avalanches)
-  eu/               — official multi-country European feeds (MeteoAlarm)
+  eu/               — official multi-country European feeds (MeteoAlarm, Euregio avalanche bulletin)
 ```
 
 Each entry covers one authority's alert service. Where one country has separate authorities for different hazards (for example, weather and earthquakes), each one with its own feed gets its own entry.
@@ -125,6 +131,9 @@ These were checked but do not have entries:
 - **SEPA flood warnings (Scotland)** — the Scottish Environment Protection Agency's Floodline site has an [RSS feed](https://floodline.sepa.org.uk/feed/), but it is not documented, no licence was found, and it was empty when checked. Other users report that it has no coordinates. Developers can use a separate API with a key from SEPA, but no public sign-up page was found.
 - **Scottish Avalanche Information Service** — its [RSS feed](https://www.sais.gov.uk/rss) only links to each day's report, with no danger levels. No documented data feed was found.
 - **Icelandic avalanche forecasts** — the Icelandic Met Office publishes these on its website, and the site loads them from its own data files, but they are not part of its documented API.
+- **Volcano alert levels (Italy)** — the Civil Protection Department shows the levels for Etna, Stromboli, Vulcano, Vesuvius, and Campi Flegrei on a [web map](https://mappe.protezionecivile.gov.it/it/mappe-e-dashboard-rischi/mappa-livelli-di-allerta-vulcani-italia/), and INGV publishes its aviation notices (VONA) for Etna and Stromboli as web pages and PDFs. No data feed was found for either.
+- **Tsunami alerts (Italy)** — INGV's tsunami alert centre (CAT-INGV) sends its alerts to the authorities and does not publish them live. No feed was found.
+- **IT-alert (Italy)** — the national system that sends public alerts to phones. Official documents plan an open data archive of its messages, but no working public feed was found.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

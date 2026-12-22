@@ -53,6 +53,9 @@ This section is new. Entries are added once each feed has been checked against i
 | [Avalanche Warning Service Bavaria](./germany/bavaria-avalanche.md) | Lawinenwarndienst Bayern | Bavarian Alps, Germany (avalanches) | CAAML v6 (JSON / XML) | Open (no account) | CC BY 4.0 |
 | [BGR Earthquakes](./germany/bgr-earthquakes.md) | BGR | Germany and nearby (earthquakes) | Text / QuakeML | Open (no account) | Not stated for this service |
 | [GEOFON Earthquakes](./germany/geofon-earthquakes.md) | GFZ | Global (earthquakes) | GeoJSON / RSS / text / QuakeML | Open (no account) | CC BY 4.0 |
+| [Icelandic Met Office Alerts](./iceland/imo-alerts.md) | IMO | Iceland (weather, landslides) | CAP 1.2 XML + RSS index / JSON | Open (no account) | CC BY 4.0 |
+| [Icelandic Volcano Alert Levels](./iceland/imo-volcanoes.md) | IMO | Iceland (volcanoes) | JSON | Open (no account) | CC BY 4.0 |
+| [Icelandic Met Office Earthquakes](./iceland/imo-earthquakes.md) | IMO | Iceland and nearby (earthquakes) | GeoJSON / CSV | Open (no account) | CC BY 4.0 |
 | [MET Norway Weather Alerts](./norway/met-alerts.md) | MET Norway | Norway and nearby seas (weather) | CAP 1.2 XML + RSS index / GeoJSON | Open (no account) | NLOD 2.0 and CC BY 4.0 |
 | [NVE Warnings](./norway/nve-warnings.md) | NVE | Norway (floods, landslides, avalanches) | CAP 1.2 XML + RSS index / JSON / XML | Open (no account) | NLOD |
 | [Norwegian National Seismic Network](./norway/nnsn-earthquakes.md) | University of Bergen | Norway and nearby (earthquakes) | Text / QuakeML | Open (no account) | Not stated |
@@ -77,7 +80,7 @@ Many official feeds use the **Common Alerting Protocol (CAP)**, an open XML stan
 Points that matter when using any CAP feed:
 
 - **Check `status`.** Only `Actual` messages are real alerts. Feeds can also carry `Test` and `Exercise` messages.
-- **Check `msgType`.** An `Update` or `Cancel` message replaces or ends the earlier messages named in its `references` field.
+- **Check `msgType`.** An `Update` or `Cancel` message replaces or ends the earlier messages named in its `references` field. Some feeds never use `Cancel` and mark ended alerts in another way, so read the entry for each feed.
 - **Check `expires`.** An alert can remain in a feed after it has expired.
 - **Expect several `info` blocks.** One message can repeat the alert in more than one language, or carry different details for different areas.
 - **Area can be a shape or a code.** When only codes are given, a separate boundary file is needed to draw the alert on a map.
@@ -98,6 +101,7 @@ alerts/
                       space weather), Avalanche Canada (avalanches), British Columbia (evacuations)
     germany/        — DWD (weather), LHP (river floods), Lawinenwarndienst Bayern (avalanches),
                       BGR and GFZ GEOFON (earthquakes)
+    iceland/        — Icelandic Met Office (weather and landslides, volcanoes, earthquakes)
     norway/         — MET Norway (weather), NVE (floods, landslides, avalanches),
                       University of Bergen (earthquakes)
     uk/             — Met Office (weather), Environment Agency and Natural Resources Wales (floods),
@@ -120,6 +124,7 @@ These were checked but do not have entries:
 - **NINA / MoWaS (Germany)** — the national civil protection warning system. The website behind the NINA app, warnung.bund.de, has JSON files that many projects use, but the responsible agency (BBK) has said that they are not a public API. Redistributing MoWaS warnings needs an agreement with BBK. The weather and flood warnings that NINA shows are available from [DWD](./germany/dwd-warnings.md) and [LHP](./germany/lhp-flood-warnings.md).
 - **SEPA flood warnings (Scotland)** — the Scottish Environment Protection Agency's Floodline site has an [RSS feed](https://floodline.sepa.org.uk/feed/), but it is not documented, no licence was found, and it was empty when checked. Other users report that it has no coordinates. Developers can use a separate API with a key from SEPA, but no public sign-up page was found.
 - **Scottish Avalanche Information Service** — its [RSS feed](https://www.sais.gov.uk/rss) only links to each day's report, with no danger levels. No documented data feed was found.
+- **Icelandic avalanche forecasts** — the Icelandic Met Office publishes these on its website, and the site loads them from its own data files, but they are not part of its documented API.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

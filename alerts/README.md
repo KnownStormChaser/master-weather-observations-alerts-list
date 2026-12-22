@@ -14,6 +14,7 @@ This section is new. Entries are added once each feed has been checked against i
 - **Official aggregators** — feeds that collect alerts from several authorities on their behalf. The operator can be a private company if a government or regulator has given it that role, as in Canada.
 - **Weather and weather-related hazards** — such as wind, rain, snow, ice, thunderstorms, heat, cold, flooding, coastal and marine hazards, fire weather, and avalanches
 - **Other natural hazards** — such as earthquakes, tsunamis, volcanoes, landslides, wildfires, and space weather (solar and geomagnetic storms). Rapid official reports of an event, such as earthquake feeds, count even though they are not warnings.
+- **Official evacuation orders and alerts** — where they are published as structured data and cover natural hazards
 - **All-hazards public alerting systems** — national or regional systems that carry every kind of public alert, such as Alert Ready in Canada
 - **Structured formats** — CAP XML, GeoJSON, JSON, or another documented schema
 
@@ -43,6 +44,7 @@ This section is new. Entries are added once each feed has been checked against i
 | [MeteoAlarm](./eu/meteoalarm.md) | National weather services; run by EUMETNET / GeoSphere Austria | Europe, 39 countries (weather) | CAP 1.2 XML + Atom index / GeoJSON | Open (no account) | Equivalent to CC BY 4.0, with extra redistribution conditions |
 | [Environment Canada](./canada/eccc-alerts.md) | ECCC | Canada (weather) | CAP 1.2 XML / GeoJSON | Open (no account) | ECCC Data Services End-use Licence |
 | [Alert Ready (NAAD System)](./canada/alert-ready.md) | Federal, provincial, territorial, and local authorities; run by Pelmorex | Canada (all hazards) | CAP 1.2 XML + Atom index | Open (no account) | None stated |
+| [BC Evacuation Orders and Alerts](./canada/bc-evacuations.md) | Local governments and First Nations; run by the Government of British Columbia | British Columbia, Canada (evacuations) | GeoJSON / JSON / GML / KML | Open (no account) | Open Government Licence - British Columbia |
 | [Earthquakes Canada](./canada/nrcan-earthquakes.md) | NRCan | Canada and nearby (earthquakes) | Atom / text / QuakeML | Open (no account) | Not stated |
 | [Avalanche Canada](./canada/avalanche-canada.md) | Avalanche Canada, Parks Canada, Kananaskis, Avalanche Québec | Canada (avalanches) | JSON / GeoJSON | Open (no account) | No open licence; public safety, education, and research use |
 | [Space Weather Canada](./canada/nrcan-space-weather.md) | NRCan | Canada (space weather) | Atom | Open (no account) | Not stated |
@@ -80,7 +82,7 @@ Entries are organized by the issuing country or organization:
 alerts/
   <country>/        — a country's official feeds
     canada/         — ECCC (weather), Alert Ready (all hazards), NRCan (earthquakes,
-                      space weather), Avalanche Canada (avalanches)
+                      space weather), Avalanche Canada (avalanches), British Columbia (evacuations)
     usa/            — NWS (weather), NOAA (tsunamis, space weather), USGS (earthquakes, volcanoes),
                       Avalanche.org (avalanches)
   eu/               — official multi-country European feeds (MeteoAlarm)

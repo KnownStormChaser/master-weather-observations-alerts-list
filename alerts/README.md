@@ -66,6 +66,9 @@ This section is new. Entries are added once each feed has been checked against i
 | [MET Norway Weather Alerts](./norway/met-alerts.md) | MET Norway | Norway and nearby seas (weather) | CAP 1.2 XML + RSS index / GeoJSON | Open (no account) | NLOD 2.0 and CC BY 4.0 |
 | [NVE Warnings](./norway/nve-warnings.md) | NVE | Norway (floods, landslides, avalanches) | CAP 1.2 XML + RSS index / JSON / XML | Open (no account) | NLOD |
 | [Norwegian National Seismic Network](./norway/nnsn-earthquakes.md) | University of Bergen | Norway and nearby (earthquakes) | Text / QuakeML | Open (no account) | Not stated |
+| [FOEN Warnings](./switzerland/foen-warnings.md) | FOEN | Switzerland (floods, forest fires, drought) | GeoJSON | Open (no account) | opendata.swiss "Open use" |
+| [SLF Avalanche Bulletin](./switzerland/slf-avalanche.md) | WSL Institute for Snow and Avalanche Research SLF | Switzerland (avalanches) | CAAML v6 (JSON) / GeoJSON | Open (no account) | CC BY 4.0 |
+| [Swiss Seismological Service Earthquakes](./switzerland/sed-earthquakes.md) | SED at ETH Zurich | Switzerland and nearby (earthquakes) | Text / QuakeML | Open (no account) | Not stated |
 | [Met Office Weather Warnings](./uk/metoffice-warnings.md) | Met Office | UK (weather) | Atom index + GeoJSON | Open with registration | Met Office Weather DataHub terms |
 | [Environment Agency Flood Warnings](./uk/ea-floods.md) | Environment Agency | England (floods) | CAP 1.2 XML + Atom index / JSON / CSV | Open (no account) | OGL v3.0 (JSON) / CC BY 4.0 (CAP) |
 | [Natural Resources Wales Flood Warnings](./uk/nrw-floods.md) | Natural Resources Wales | Wales (floods) | JSON | Open with registration | OGL |
@@ -115,6 +118,7 @@ alerts/
                       INGV (earthquakes), AINEVA (avalanches)
     norway/         — MET Norway (weather), NVE (floods, landslides, avalanches),
                       University of Bergen (earthquakes)
+    switzerland/    — FOEN (floods, forest fires, drought), SLF (avalanches), SED (earthquakes)
     uk/             — Met Office (weather), Environment Agency and Natural Resources Wales (floods),
                       GOV.UK (all hazards), BGS (earthquakes)
     usa/            — NWS (weather), NOAA (tsunamis, space weather), USGS (earthquakes, volcanoes),
@@ -142,6 +146,8 @@ These were checked but do not have entries:
 - **GeoSphere earthquakes (Austria)** — GeoSphere Austria shows recent earthquakes on [its website](https://geosphere.at/en/maps/current-earthquakes/earthquakes-maps-and-lists), but its open data site has no earthquake dataset.
 - **Flood warnings (Austria)** — shown on the [eHYD map](https://ehyd.gv.at/), but not in its open data service. The site does not allow other downloads. [River levels with flood stages](./austria/ehyd-river-levels.md) are open.
 - **AT-Alert (Austria)** — the national system that sends public alerts to phones. No public feed was found.
+- **MeteoSwiss weather warnings (Switzerland)** — not part of MeteoSwiss's [open data](https://opendatadocs.meteoswiss.ch/), and not on its roadmap in December 2026. The warnings are available through [MeteoAlarm](./eu/meteoalarm.md).
+- **Alertswiss (Switzerland)** — the national system for all public alerts. Its [website](https://www.alert.swiss/) loads alerts from a JSON file, but this is not documented as a public data feed. The government plans to open the alerts to others in a CAP format, [CAP Suisse](https://www.babs.admin.ch/de/polyalert-de), by 2027.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

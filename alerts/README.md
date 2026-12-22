@@ -4,20 +4,20 @@ This section catalogues **official weather alert feeds with freely downloadable,
 
 > **Safety note:** this is a list of data sources, not a warning service. Feeds can be delayed, change, or fail. For decisions about safety, follow your national weather service and local authorities.
 
-**This section is new and has no entries yet.** Entries are added once each feed has been checked against its live data.
+This section is new. Entries are added once each feed has been checked against its live data.
 
 ---
 
 ## What this section includes
 
 - **Issuers' own feeds** — alerts published directly by the responsible national or regional authority
-- **Official aggregators** — feeds that collect alerts from several authorities on their behalf
+- **Official aggregators** — feeds that collect alerts from several authorities on their behalf. The operator can be a private company if a government or regulator has given it that role, as in Canada.
 - **Weather and weather-related hazards** — such as wind, rain, snow, ice, thunderstorms, heat, cold, flooding, coastal and marine hazards, fire weather, and avalanches
 - **Structured formats** — CAP XML, GeoJSON, JSON, or another documented schema
 
 ## What this section does NOT include
 
-- Alerts written or reissued by private companies
+- Alerts written or reissued by private companies acting on their own
 - Warning maps, web pages, images, or apps with no downloadable feed
 - Feeds that carry only a headline or free text, with no separate fields for the event, area, and times
 - Feeds that need payment, a contract, or approval beyond simple registration
@@ -38,7 +38,8 @@ This section catalogues **official weather alert feeds with freely downloadable,
 
 | Feed | Issuer | Coverage | Format | Access | Licence |
 |---|---|---|---|---|---|
-| *No entries yet* | | | | | |
+| [Environment Canada](./canada/eccc-alerts.md) | ECCC | Canada (weather) | CAP 1.2 XML / GeoJSON | Open (no account) | ECCC Data Services End-use Licence |
+| [Alert Ready (NAAD System)](./canada/alert-ready.md) | Federal, provincial, territorial, and local authorities; run by Pelmorex | Canada (all hazards) | CAP 1.2 XML + Atom index | Open (no account) | None stated |
 
 ---
 
@@ -65,7 +66,8 @@ Entries are organized by the issuing country or organization:
 
 ```
 alerts/
-  <country>/        — a national authority's own feed
+  <country>/        — a country's official feeds
+    canada/         — ECCC (weather), Alert Ready (all hazards)
   eu/               — official multi-country European feeds
 ```
 

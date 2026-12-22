@@ -20,7 +20,7 @@ No meteorology background is required to use this repository.
 |---|---|---|
 | [**Radar**](./radar/README.md) | Weather-radar networks and composites with downloadable gridded or single-site data | 17 entries |
 | [**Satellites**](./satellites/README.md) | Operational weather satellites with downloadable Level 1 or Level 2 data | 6 entries |
-| [**Alerts**](./alerts/README.md) | Official weather warnings, watches, and advisories in machine-readable formats | New section, no entries yet |
+| [**Alerts**](./alerts/README.md) | Official weather warnings, watches, and advisories in machine-readable formats | 2 entries |
 
 Each section has its own README with an index of its entries and its detailed scope rules.
 
@@ -41,7 +41,7 @@ Each section has its own README with an index of its entries and its detailed sc
 - Data that requires approval gates or vetted-user programs beyond simple registration
 - Sources that only provide maps, images, or viewers without downloadable data (e.g., web radar loops, warning maps)
 - Commercial weather satellites, and Earth observation missions outside the operational weather scope
-- Alerts written or reissued by private companies
+- Alerts written or reissued by private companies (a company that runs the official national system on behalf of public authorities is not excluded)
 - **Other observation types**, such as surface stations, lightning networks, and buoys, which are not covered at present
 
 A note on free registration: some operators (notably EUMETSAT and KNMI) require a free account to download data. These are not paywalls — there is no fee, no approval gate, and no commercial-use restriction. Entries clearly note when registration is required so users know what to expect.

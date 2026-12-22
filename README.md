@@ -1,6 +1,6 @@
 # master-weather-observations-alerts-list
 
-This repository is a **simple, human-readable catalog of publicly available weather radar, weather satellite, and weather alert data**.
+This repository is a **simple, human-readable catalog of publicly available weather radar, weather satellite, and natural hazard alert data**.
 
 It lists official sources whose data can be **freely downloaded** by anyone, in a form that software can read. It is the companion to the [Master Weather Model List](https://github.com/KnownStormChaser/master-weather-model-list), which covers forecast models.
 
@@ -20,7 +20,7 @@ No meteorology background is required to use this repository.
 |---|---|---|
 | [**Radar**](./radar/README.md) | Weather-radar networks and composites with downloadable gridded or single-site data | 17 entries |
 | [**Satellites**](./satellites/README.md) | Operational weather satellites with downloadable Level 1 or Level 2 data | 6 entries |
-| [**Alerts**](./alerts/README.md) | Official weather warnings, watches, and advisories in machine-readable formats | 2 entries |
+| [**Alerts**](./alerts/README.md) | Official alerts for weather and other natural hazards (earthquakes, tsunamis, volcanoes, and more), and all-hazards public alerting systems | 7 entries |
 
 Each section has its own README with an index of its entries and its detailed scope rules.
 
@@ -29,7 +29,7 @@ Each section has its own README with an index of its entries and its detailed sc
 ## What this repository includes
 - **Operational weather radar networks and composites** with openly distributed gridded or structured data (e.g., reflectivity mosaics, precipitation estimates, single-site volumes)
 - **Operational weather satellites** with openly distributed raw data (Level 1 calibrated radiances, Level 2 retrievals)
-- **Official weather alert feeds** in structured, machine-readable formats (e.g., CAP XML, GeoJSON)
+- **Official alert feeds for weather and other natural hazards**, and all-hazards public alerting systems, in structured, machine-readable formats (e.g., CAP XML, GeoJSON)
 - **Free and publicly downloadable data**, including:
   - Data with no account required (e.g., AWS Open Data buckets, open HTTP servers)
   - Data requiring free registration or a free API key (e.g., EUMETSAT Data Store, KNMI Data Platform)
@@ -42,6 +42,7 @@ Each section has its own README with an index of its entries and its detailed sc
 - Sources that only provide maps, images, or viewers without downloadable data (e.g., web radar loops, warning maps)
 - Commercial weather satellites, and Earth observation missions outside the operational weather scope
 - Alerts written or reissued by private companies (a company that runs the official national system on behalf of public authorities is not excluded)
+- Alert feeds that cover only law enforcement, civil danger, hazardous materials, or similar non-natural hazards
 - **Other observation types**, such as surface stations, lightning networks, and buoys, which are not covered at present
 
 A note on free registration: some operators (notably EUMETSAT and KNMI) require a free account to download data. These are not paywalls — there is no fee, no approval gate, and no commercial-use restriction. Entries clearly note when registration is required so users know what to expect.
@@ -68,7 +69,7 @@ templates/    — starting points for new entries
 | You are looking for | Go to |
 |---|---|
 | What radars or satellites are measuring now | This repository |
-| Official warnings that are in force | This repository |
+| Official weather and natural hazard alerts | This repository |
 | Radar-based nowcasts (the next 0–6 hours) | [Nowcasting models](https://github.com/KnownStormChaser/master-weather-model-list/tree/main/models/nowcasting_models) |
 | Weather, wave, ocean, or air quality forecasts | [Master Weather Model List](https://github.com/KnownStormChaser/master-weather-model-list) |
 | Hurricane and typhoon forecast tracks and cones | [Tropical cyclone section](https://github.com/KnownStormChaser/master-weather-model-list/blob/main/models/tropical_cyclone_models/README.md) of the model list |

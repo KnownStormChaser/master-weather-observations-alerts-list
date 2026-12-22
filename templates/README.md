@@ -5,7 +5,7 @@ These templates are here to make adding new entries fast and consistent.
 The available templates are:
 - [`radar.template.md`](./radar.template.md) — weather-radar networks and composites
 - [`satellite.template.md`](./satellite.template.md) — operational weather satellite series and constellations
-- [`alerts.template.md`](./alerts.template.md) — official weather alert feeds and services
+- [`alerts.template.md`](./alerts.template.md) — official alert feeds for weather, other natural hazards, and all hazards
 
 How to use:
 1. Copy the template that fits the data.

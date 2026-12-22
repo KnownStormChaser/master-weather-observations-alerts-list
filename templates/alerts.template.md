@@ -18,7 +18,7 @@ collects alerts from several authorities.>
 ---
 
 ## Hazards and alert levels
-- **Hazards covered:** <e.g., wind, rain, snow, thunderstorms, tornadoes, heat, cold, flooding, marine, air quality, avalanche>
+- **Hazards covered:** <e.g., wind, rain, snow, thunderstorms, tornadoes, heat, cold, flooding, marine, air quality, avalanche, earthquake, tsunami, volcano; or all hazards>
 - **Alert types:** <e.g., warning / watch / advisory / statement>
 - **Level or colour system:** <e.g., yellow / orange / red, and what decides the level. Note if there is none.>
 - **Typical lead time:** <How far ahead alerts are issued, if stated>
@@ -61,7 +61,8 @@ and licence of the boundary file, and how often it changes.>
 
 ## Scope note (optional)
 <Use only when something about the feed needs flagging, e.g., an open feed whose
-licence is unclear, or an official feed that includes non-weather hazards.>
+licence is unclear, or a feed that reports events after they happen rather than
+issuing warnings.>
 
 ---
 

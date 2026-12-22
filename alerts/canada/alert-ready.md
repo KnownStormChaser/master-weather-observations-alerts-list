@@ -71,8 +71,39 @@ Two provinces also publish CAP feeds of their own. They are listed here rather t
 
 - **Alberta's older address.** The WMO Register still lists `emergencyalert.alberta.ca/aeapublic/feed.atom`. Alberta's own alert page now links to the feed in the table instead.
 - **Licence.** The general website terms of both provinces allow non-commercial copying, and require written permission for commercial use. Whether those terms cover the alert feeds is **TBD**.
-- **Quebec** has no separate feed in the WMO Register: its entry points to the national feed.
-- **Other provinces and territories:** not yet checked.
+
+### British Columbia: evacuation orders and alerts
+BC has no CAP feed of its own that we could find, but it does publish its current evacuation orders and alerts as open data.
+
+| Field | Details |
+|---|---|
+| **Data** | https://services6.arcgis.com/ubm4tcTYICKBpist/arcgis/rest/services/Evacuation_Orders_and_Alerts/FeatureServer/0 (ArcGIS REST; JSON, GeoJSON or PBF) |
+| **Current records as GeoJSON** | https://services6.arcgis.com/ubm4tcTYICKBpist/arcgis/rest/services/Evacuation_Orders_and_Alerts/FeatureServer/0/query?where=1%3D1&outFields=*&f=geojson |
+| **Dataset page** | https://catalogue.data.gov.bc.ca/dataset/evacuation-orders-and-alerts (also WMS and KML) |
+| **Contents** | Polygons with event name, event type, order or alert status, issuing agency, homes and population affected, and dates |
+| **Licence** | Open Government Licence - British Columbia |
+| **Past records** | [Historical Orders and Alerts](https://catalogue.data.gov.bc.ca/dataset/historical-orders-and-alerts), from summer 2017 |
+
+- On 22 December 2026 it held 12 records: 5 flood, 4 landslide and 3 fire.
+- Rescinded orders are moved to the historical dataset. Long-running ones stay: some current records were last modified in 2022 and 2023, so check `DATE_MODIFIED`.
+- There is no expiry time, severity or instruction text.
+- BC also publishes a [yearly archive](https://catalogue.data.gov.bc.ca/dataset/bc-emergency-alert-archive) of the BC Emergency Alerts it has sent since 2021. It is not live.
+
+### Provinces and territories without a public feed
+Checked in December 2026. "None found" means no feed was documented or linked, not that none exists.
+
+| Province or territory | Alert page | What was found |
+|---|---|---|
+| **Manitoba** | [MB Ready](https://mbready.manitoba.ca/) | None found. The site runs on an internal API with no public documentation. It includes Alert Ready alerts. |
+| **Newfoundland and Labrador** | [NL Alert](https://www.gov.nl.ca/beprepared/alerts-and-monitoring/) | None found. The site's RSS feed holds only a 2019 placeholder post. |
+| **Northwest Territories** | [NWT Alert](https://www.nwtalert.ca/#/) | None found. Runs on Alertable, a commercial platform, and shows Alert Ready and ECCC alerts alongside the territory's own. |
+| **Nova Scotia** | [NS Alert](https://emergencyinfo.novascotia.ca/) | No alert feed found. Alerts are an embedded Alertable page. The site's RSS feed carries news and safety tips, not alerts. |
+| **Prince Edward Island** | [Alerts and Advisories](https://www.princeedwardisland.ca/en/alerts) | None found, but the site refuses automated requests, so this is not fully checked. The page also covers road work and service notices. |
+| **Quebec** | [Québec En Alerte](https://alerte.gouv.qc.ca/en) | None found. Its WMO Register entry points to the national feed. The open [civil security events dataset](https://www.donneesquebec.ca/recherche/dataset/evenements-de-securite-civile) covers only events that have ended. |
+| **Yukon** | [Emergency updates](https://yukon.ca/en/emergencies-and-safety/emergency-updates/get-emergency-updates) | None found, but the site refuses automated requests, so this is not fully checked. Its [RSS page](https://yukon.ca/en/rss) offers news releases only. |
+
+- **New Brunswick, Nunavut and Ontario:** not yet checked in detail.
+- **EmergencyInfoBC** has an RSS feed, but its newest post was from March 2024 when checked. Use the dataset above instead.
 
 ---
 

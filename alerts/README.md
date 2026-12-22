@@ -40,6 +40,7 @@ This section is new. Entries are added once each feed has been checked against i
 
 | Feed | Issuer | Coverage | Format | Access | Licence |
 |---|---|---|---|---|---|
+| [MeteoAlarm](./eu/meteoalarm.md) | National weather services; run by EUMETNET / GeoSphere Austria | Europe, 39 countries (weather) | CAP 1.2 XML + Atom index / GeoJSON | Open (no account) | Equivalent to CC BY 4.0, with extra redistribution conditions |
 | [Environment Canada](./canada/eccc-alerts.md) | ECCC | Canada (weather) | CAP 1.2 XML / GeoJSON | Open (no account) | ECCC Data Services End-use Licence |
 | [Alert Ready (NAAD System)](./canada/alert-ready.md) | Federal, provincial, territorial, and local authorities; run by Pelmorex | Canada (all hazards) | CAP 1.2 XML + Atom index | Open (no account) | None stated |
 | [Earthquakes Canada](./canada/nrcan-earthquakes.md) | NRCan | Canada and nearby (earthquakes) | Atom / text / QuakeML | Open (no account) | Not stated |
@@ -82,7 +83,7 @@ alerts/
                       space weather), Avalanche Canada (avalanches)
     usa/            — NWS (weather), NOAA (tsunamis, space weather), USGS (earthquakes, volcanoes),
                       Avalanche.org (avalanches)
-  eu/               — official multi-country European feeds
+  eu/               — official multi-country European feeds (MeteoAlarm)
 ```
 
 Each entry covers one authority's alert service. Where one country has separate authorities for different hazards (for example, weather and earthquakes), each one with its own feed gets its own entry.

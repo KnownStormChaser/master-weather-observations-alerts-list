@@ -69,6 +69,7 @@ This feed reports events rather than issuing warnings. It is included because of
 ## Notes
 - **The `tsunami` field is not a tsunami alert.** A value of `1` only means a large earthquake in an ocean region. USGS refers users to tsunami.gov.
 - **Early values change.** The first magnitude and location are often automatic. Check `status` and `updated`.
+- **Canada.** [Earthquakes Canada](../canada/nrcan-earthquakes.md) is the official source for Canadian earthquakes.
 - **Checked against live data:** 22 December 2026.
 
 ---

@@ -61,6 +61,7 @@ The API is public and documented, but no licence is stated. Individual centers h
 - **Seasonal.** Most centers publish from about December to April.
 - **Dates have no time zone.** `start_date` and `end_date` are in local time; use the `timezone` field.
 - **Aggregator overlap.** Avalanche warnings are also sent through the [NWS alerts feed](./nws-alerts.md) at the centers' request. When checked, the one warning here, from the Gallatin National Forest center in Montana, was there too.
+- **Canada.** See [Avalanche Canada](../canada/avalanche-canada.md).
 - **Checked against live data:** 22 December 2026 (94 zones from 29 centers).
 
 ---

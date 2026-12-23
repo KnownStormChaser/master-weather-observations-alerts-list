@@ -75,6 +75,11 @@ This section is new. Entries are added once each feed has been checked against i
 | [Regional Warning System (RSO)](./poland/rso-alerts.md) | Province crisis centres and national bodies; run by the interior ministry with TVP | Poland (all hazards) | XML / JSON | Open (no account) | Not stated |
 | [Polish Avalanche Bulletins](./poland/avalanche-bulletins.md) | TOPR and GOPR | Mountains of southern Poland (avalanches) | JSON (based on CAAML v6) | Open (no account) | Not stated |
 | [Forest Fire Danger](./poland/forest-fire-danger.md) | State Forests | Poland (forest fire danger, March to September) | GeoJSON / JSON | Open (no account) | CC BY 4.0 |
+| [AEMET Weather Warnings](./spain/aemet-warnings.md) | AEMET | Spain (weather) | CAP 1.2 XML + RSS / Atom index | Open (no account) | AEMET legal notice (reuse allowed with credit) |
+| [MeteoGalicia Weather Warnings](./spain/meteogalicia-warnings.md) | MeteoGalicia | Galicia, Spain (weather) | RSS with structured fields | Open (no account) | CC BY-SA 4.0 |
+| [IGN Earthquakes](./spain/ign-earthquakes.md) | IGN | Spain and nearby (earthquakes) | GeoRSS / GeoJSON / GML | Open (no account) | CC BY 4.0 |
+| [Spanish Pyrenees Avalanche Bulletins](./spain/avalanche-bulletins.md) | Val d'Aran, Aragon, and ICGC | Pyrenees of Aragon and Catalonia, Spain (avalanches) | CAAML v6 (JSON / XML) / JSON | Open (no account) | Not stated for Val d'Aran and Aragon; CC BY 4.0 for ICGC in general |
+| [Catalonia Civil Protection Plans](./spain/catalonia-emergency-plans.md) | Government of Catalonia | Catalonia, Spain (all hazards) | JSON / CSV | Open (no account) | Government of Catalonia open data terms |
 | [FOEN Warnings](./switzerland/foen-warnings.md) | FOEN | Switzerland (floods, forest fires, drought) | GeoJSON | Open (no account) | opendata.swiss "Open use" |
 | [SLF Avalanche Bulletin](./switzerland/slf-avalanche.md) | WSL Institute for Snow and Avalanche Research SLF | Switzerland (avalanches) | CAAML v6 (JSON) / GeoJSON | Open (no account) | CC BY 4.0 |
 | [Swiss Seismological Service Earthquakes](./switzerland/sed-earthquakes.md) | SED at ETH Zurich | Switzerland and nearby (earthquakes) | Text / QuakeML | Open (no account) | Not stated |
@@ -131,6 +136,8 @@ alerts/
                       University of Bergen (earthquakes)
     poland/         — IMGW-PIB (weather, floods, drought), RSO (all hazards),
                       TOPR and GOPR (avalanches), State Forests (forest fires)
+    spain/          — AEMET and MeteoGalicia (weather), IGN (earthquakes),
+                      Pyrenees avalanche services (avalanches), Catalonia (all hazards)
     switzerland/    — FOEN (floods, forest fires, drought), SLF (avalanches), SED (earthquakes)
     uk/             — Met Office (weather), Environment Agency and Natural Resources Wales (floods),
                       GOV.UK (all hazards), BGS (earthquakes)
@@ -165,6 +172,11 @@ These were checked but do not have entries:
 - **Tsunami alerts (France)** — the national centre, CENALT, sends its alerts to the authorities and lists them on [its website](https://www.info-tsunami.fr/). No data feed was found.
 - **Volcano alert levels (France)** — the volcano observatories of Réunion, Guadeloupe, and Martinique publish bulletins as web pages and PDFs. No data feed was found.
 - **Earthquakes (Poland)** — the [Institute of Geophysics](https://www.igf.edu.pl/en/) and the [Upper Silesian network](https://grss.gig.eu/en/home-page-english/), which covers mining tremors, publish events on their websites. No documented data feed was found. [GEOFON](./germany/geofon-earthquakes.md) covers larger earthquakes there.
+- **Flood warnings (Spain)** — each river basin authority runs its own system (SAIH), and no national feed was found. The Ebro authority's [SAIH Ebro](https://www.saihebro.com/) site has flood warning levels and an open data service, but it could not be reached when checked.
+- **Volcano alert level (Canary Islands)** — the Canary Islands government sets a colour level and publishes it on [its website](https://www.gobiernodecanarias.org/infovolcanlapalma/semaforo/). No data feed was found.
+- **Tsunami alerts (Spain)** — the National Geographic Institute sends its alerts to the civil protection authorities. No public feed was found.
+- **ES-Alert (Spain)** — the national system that sends public alerts to phones. No public feed was found.
+- **Forest fire danger (Spain)** — AEMET's open data service has daily danger maps, but they are listed as maps and not as data.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

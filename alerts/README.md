@@ -55,6 +55,8 @@ This section is new. Entries are added once each feed has been checked against i
 | [Earthquakes Canada](./canada/nrcan-earthquakes.md) | NRCan | Canada and nearby (earthquakes) | Atom / text / QuakeML | Open (no account) | Not stated |
 | [Avalanche Canada](./canada/avalanche-canada.md) | Avalanche Canada, Parks Canada, Kananaskis, Avalanche Québec | Canada (avalanches) | JSON / GeoJSON | Open (no account) | No open licence; public safety, education, and research use |
 | [Space Weather Canada](./canada/nrcan-space-weather.md) | NRCan | Canada (space weather) | Atom | Open (no account) | Not stated |
+| [DMI Weather Warnings](./denmark/dmi-warnings.md) | DMI | Denmark and Greenland (weather; floods in Denmark) | JSON / CAP 1.2 XML + Atom index (Denmark only) | Open (no account) | Not stated for JSON; MeteoAlarm terms for CAP |
+| [GEUS Earthquakes](./denmark/geus-earthquakes.md) | GEUS | Denmark, Greenland, and nearby (earthquakes) | GeoJSON / WFS | Open (no account) | CC BY 4.0 |
 | [FMI Weather Warnings](./finland/fmi-warnings.md) | FMI | Finland and nearby seas (weather, marine) | CAP 1.2 XML + Atom / RSS index | Open (no account) | CC BY 4.0 |
 | [Syke Flood Warnings](./finland/syke-floods.md) | Syke (Flood Centre) | Finland (floods) | CAP 1.2 XML in Atom | Open (no account) | Not stated in the feed; CC BY 4.0 for Syke open data in general |
 | [Institute of Seismology Earthquakes](./finland/helsinki-earthquakes.md) | University of Helsinki | Finland and nearby (earthquakes) | Text columns in HTML / CSV export | Open with restrictions (consult before research or commercial use) | Not stated |
@@ -143,6 +145,7 @@ alerts/
     belgium/        — RMI (weather), BE-Alert (all hazards), Royal Observatory (earthquakes)
     canada/         — ECCC (weather), Alert Ready (all hazards), NRCan (earthquakes,
                       space weather), Avalanche Canada (avalanches), British Columbia (evacuations)
+    denmark/        — DMI (weather) and GEUS (earthquakes), both including Greenland
     finland/        — FMI (weather and marine), Syke (floods),
                       University of Helsinki (earthquakes)
     france/         — Météo-France (weather, avalanches, forest fires), Vigicrues (floods),
@@ -212,6 +215,9 @@ These were checked but do not have entries:
 - **Wildfire risk (Netherlands)** — the fire service shows a phase for each region on [its website](https://www.brandweer.nl/natuurbrandrisico/). No data feed was found.
 - **Flood warnings (Belgium)** — [Wallonia](https://hydrometrie.wallonie.be/) and [Flanders](https://waterinfo.vlaanderen.be/) each show flood status on their websites. Both have open data services for river levels, but no data feed was found for the flood phases themselves.
 - **Earthquakes (Luxembourg)** — the [European Center for Geodynamics and Seismology](https://www.ecgs.lu/seismic-network/) runs the national network, but no earthquake feed was found. The [Belgian feed](./belgium/rob-earthquakes.md) also covers Luxembourg.
+- **S!RENEN (Denmark)** — the national system that sends public alerts to phones. [Its website](https://www.brs.dk/en/sirenen/) explains the system, but no public data feed of the alerts was found.
+- **Fire danger and burning bans (Denmark)** — the Danish Emergency Management Agency shows a fire danger index and local burning bans on [Brandfare.dk](https://www.brs.dk/da/borger/forebyg-brand/brandfare.dk). No documented data feed was found.
+- **Tsunami and landslide alerts (Greenland)** — no public data feed was found.
 - **Emergency warnings (Finland)** — the national warnings that authorities send to phones, radio, and TV (*vaaratiedote*, FI-Alert). The Emergency Response Centre Agency shows them on [112.fi](https://112.fi/en/) while they are in force. The site's [RSS feed](https://112.fi/en/incident-notifications-archive/-/asset_publisher/fc79J0cu9lDI/rss) is for problems with the 112 emergency number service, not for these warnings. No data feed for the warnings was found.
 - **Avalanche forecasts (Finland)** — FMI publishes these for mountain areas in Lapland and Ruka in winter, on [its website](https://en.ilmatieteenlaitos.fi/avalanche-forecast). The map is an image, and no data feed was found.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).

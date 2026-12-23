@@ -75,6 +75,11 @@ This section is new. Entries are added once each feed has been checked against i
 | [Regional Warning System (RSO)](./poland/rso-alerts.md) | Province crisis centres and national bodies; run by the interior ministry with TVP | Poland (all hazards) | XML / JSON | Open (no account) | Not stated |
 | [Polish Avalanche Bulletins](./poland/avalanche-bulletins.md) | TOPR and GOPR | Mountains of southern Poland (avalanches) | JSON (based on CAAML v6) | Open (no account) | Not stated |
 | [Forest Fire Danger](./poland/forest-fire-danger.md) | State Forests | Poland (forest fire danger, March to September) | GeoJSON / JSON | Open (no account) | CC BY 4.0 |
+| [IPMA Weather Warnings](./portugal/ipma-warnings.md) | IPMA | Portugal, including Madeira and the Azores (weather) | JSON | Open with restrictions (non-profit use) | IPMA terms of use |
+| [IPMA Earthquakes](./portugal/ipma-earthquakes.md) | IPMA | Portugal and nearby (earthquakes) | JSON | Open with restrictions (non-profit use) | IPMA terms of use |
+| [IPMA Forest Fire Danger](./portugal/ipma-fire-danger.md) | IPMA | Mainland Portugal (forest fire danger) | JSON | Open with restrictions (non-profit use) | IPMA terms of use |
+| [Azores Civil Protection Alerts](./portugal/azores-alerts.md) | SRPCBA, with IPMA and CIVISA | Azores, Portugal (weather, felt earthquakes) | JSON | Open (no account) | Not stated |
+| [ANEPC Active Incidents](./portugal/anepc-incidents.md) | ANEPC | Mainland Portugal (wildfires, floods, landslides, and other incidents) | GeoJSON / JSON | Open (no account) | Not stated on the layer; CC BY on the open data portal |
 | [AEMET Weather Warnings](./spain/aemet-warnings.md) | AEMET | Spain (weather) | CAP 1.2 XML + RSS / Atom index | Open (no account) | AEMET legal notice (reuse allowed with credit) |
 | [MeteoGalicia Weather Warnings](./spain/meteogalicia-warnings.md) | MeteoGalicia | Galicia, Spain (weather) | RSS with structured fields | Open (no account) | CC BY-SA 4.0 |
 | [IGN Earthquakes](./spain/ign-earthquakes.md) | IGN | Spain and nearby (earthquakes) | GeoRSS / GeoJSON / GML | Open (no account) | CC BY 4.0 |
@@ -136,6 +141,8 @@ alerts/
                       University of Bergen (earthquakes)
     poland/         — IMGW-PIB (weather, floods, drought), RSO (all hazards),
                       TOPR and GOPR (avalanches), State Forests (forest fires)
+    portugal/       — IPMA (weather, earthquakes, forest fire danger),
+                      ANEPC (active incidents), Azores civil protection (weather, earthquakes)
     spain/          — AEMET and MeteoGalicia (weather), IGN (earthquakes),
                       Pyrenees avalanche services (avalanches), Catalonia (all hazards)
     switzerland/    — FOEN (floods, forest fires, drought), SLF (avalanches), SED (earthquakes)
@@ -177,6 +184,9 @@ These were checked but do not have entries:
 - **Tsunami alerts (Spain)** — the National Geographic Institute sends its alerts to the civil protection authorities. No public feed was found.
 - **ES-Alert (Spain)** — the national system that sends public alerts to phones. No public feed was found.
 - **Forest fire danger (Spain)** — AEMET's open data service has daily danger maps, but they are listed as maps and not as data.
+- **Flood warnings (Portugal)** — the Portuguese Environment Agency shows flood alerts for river stations on its [InfoÁgua](https://infoagua.apambiente.pt/pt/cheias) website. No documented data feed was found.
+- **Volcano alert levels (Azores)** — CIVISA lists the current levels on [its website](https://www.civisa.pt/alertas). No data feed was found.
+- **Tsunami alerts (Portugal)** — no public data feed was found for the national tsunami warning centre, run by IPMA.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

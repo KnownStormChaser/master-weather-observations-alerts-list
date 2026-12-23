@@ -65,6 +65,7 @@ This section is new. Entries are added once each feed has been checked against i
 | [Icelandic Met Office Alerts](./iceland/imo-alerts.md) | IMO | Iceland (weather, landslides) | CAP 1.2 XML + RSS index / JSON | Open (no account) | CC BY 4.0 |
 | [Icelandic Volcano Alert Levels](./iceland/imo-volcanoes.md) | IMO | Iceland (volcanoes) | JSON | Open (no account) | CC BY 4.0 |
 | [Icelandic Met Office Earthquakes](./iceland/imo-earthquakes.md) | IMO | Iceland and nearby (earthquakes) | GeoJSON / CSV | Open (no account) | CC BY 4.0 |
+| [Met Éireann Weather Warnings](./ireland/met-eireann-warnings.md) | Met Éireann | Ireland and its coastal waters (weather, marine) | CAP 1.2 XML + RSS index / JSON | Open (no account) | Met Éireann Custom Open Data Licence (CC BY 4.0 with extra conditions) |
 | [Italian Civil Protection Alerts](./italy/dpc-alerts.md) | Regional alert centres; run by the Dipartimento della Protezione Civile | Italy (floods, landslides, thunderstorms) | GeoJSON / CAP 1.2 XML (ZIP) / shapefile | Open (no account) | CC BY 4.0 |
 | [INGV Earthquakes](./italy/ingv-earthquakes.md) | INGV | Italy and nearby, plus larger events worldwide (earthquakes) | GeoJSON / text / QuakeML | Open (no account) | CC BY 4.0 |
 | [AINEVA Avalanche Bulletins](./italy/aineva-avalanche.md) | Regional avalanche services; run by AINEVA | Six regions of Italy (avalanches) | CAAML v6 (JSON / XML) | Open (no account) | CC BY 4.0 |
@@ -135,6 +136,7 @@ alerts/
     germany/        — DWD (weather), LHP (river floods), Lawinenwarndienst Bayern (avalanches),
                       BGR and GFZ GEOFON (earthquakes)
     iceland/        — Icelandic Met Office (weather and landslides, volcanoes, earthquakes)
+    ireland/        — Met Éireann (weather and marine)
     italy/          — Civil Protection Department (floods, landslides, thunderstorms),
                       INGV (earthquakes), AINEVA (avalanches)
     norway/         — MET Norway (weather), NVE (floods, landslides, avalanches),
@@ -187,6 +189,9 @@ These were checked but do not have entries:
 - **Flood warnings (Portugal)** — the Portuguese Environment Agency shows flood alerts for river stations on its [InfoÁgua](https://infoagua.apambiente.pt/pt/cheias) website. No documented data feed was found.
 - **Volcano alert levels (Azores)** — CIVISA lists the current levels on [its website](https://www.civisa.pt/alertas). No data feed was found.
 - **Tsunami alerts (Portugal)** — no public data feed was found for the national tsunami warning centre, run by IPMA.
+- **Flood forecasts (Ireland)** — Met Éireann launched a public [flood forecast](https://www.met.ie/forecasts/flood-forecast) in December 2026, with four levels for each county. It is published as map images and text, and no data feed was found. The Office of Public Works has open [river levels](https://waterlevel.ie/page/api/), but without flood stages in its live files.
+- **Forest fire danger notices (Ireland)** — the Department of Agriculture issues these as web notices. No data feed was found.
+- **Earthquakes (Ireland)** — the [Irish National Seismic Network](https://www.insn.ie/events/) lists events in web tables. No event data service was found. [BGS](./uk/bgs-earthquakes.md) covers nearby areas.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

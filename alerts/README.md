@@ -46,6 +46,9 @@ This section is new. Entries are added once each feed has been checked against i
 | [GeoSphere Austria Weather Warnings](./austria/geosphere-warnings.md) | GeoSphere Austria | Austria (weather) | GeoJSON | Open (no account) | CC BY 4.0 |
 | [eHYD River Levels](./austria/ehyd-river-levels.md) | Federal states; run by the federal ministry (BMLUK) | Austria (flood stages) | GeoJSON / GML | Open (no account) | CC BY 4.0 |
 | [Austrian Avalanche Bulletins](./austria/avalanche-bulletins.md) | Avalanche services of five states | Austria, except Tyrol and Carinthia (avalanches) | CAAML v6 (JSON / XML) | Open (no account) | Not stated |
+| [RMI Weather Warnings](./belgium/rmi-warnings.md) | RMI | Belgium (weather) | CAP 1.2 XML | Open (no account) | CC BY 4.0 |
+| [BE-Alert](./belgium/be-alert.md) | Local, provincial, and federal authorities; run by the National Crisis Center | Belgium (all hazards) | CAP 1.2 XML + RSS / Atom / JSON index | Open with registration | Not stated |
+| [Royal Observatory Earthquakes](./belgium/rob-earthquakes.md) | Royal Observatory of Belgium | Belgium and nearby (earthquakes) | Atom with coordinates | Open with restrictions (no commercial use) | Royal Observatory data policy |
 | [Environment Canada](./canada/eccc-alerts.md) | ECCC | Canada (weather) | CAP 1.2 XML / GeoJSON | Open (no account) | ECCC Data Services End-use Licence |
 | [Alert Ready (NAAD System)](./canada/alert-ready.md) | Federal, provincial, territorial, and local authorities; run by Pelmorex | Canada (all hazards) | CAP 1.2 XML + Atom index | Open (no account) | None stated |
 | [BC Evacuation Orders and Alerts](./canada/bc-evacuations.md) | Local governments and First Nations; run by the Government of British Columbia | British Columbia, Canada (evacuations) | GeoJSON / JSON / GML / KML | Open (no account) | Open Government Licence - British Columbia |
@@ -132,6 +135,7 @@ alerts/
   <country>/        — a country's official feeds
     austria/        — GeoSphere Austria (weather), eHYD (flood stages),
                       state avalanche services (avalanches)
+    belgium/        — RMI (weather), BE-Alert (all hazards), Royal Observatory (earthquakes)
     canada/         — ECCC (weather), Alert Ready (all hazards), NRCan (earthquakes,
                       space weather), Avalanche Canada (avalanches), British Columbia (evacuations)
     france/         — Météo-France (weather, avalanches, forest fires), Vigicrues (floods),
@@ -198,6 +202,7 @@ These were checked but do not have entries:
 - **Earthquakes (Ireland)** — the [Irish National Seismic Network](https://www.insn.ie/events/) lists events in web tables. No event data service was found. [BGS](./uk/bgs-earthquakes.md) covers nearby areas.
 - **Flood and storm surge warnings (Netherlands)** — the national water management centre (WMCN) publishes these on [its website](https://waterberichtgeving.rws.nl/). No documented data feed was found.
 - **Wildfire risk (Netherlands)** — the fire service shows a phase for each region on [its website](https://www.brandweer.nl/natuurbrandrisico/). No data feed was found.
+- **Flood warnings (Belgium)** — [Wallonia](https://hydrometrie.wallonie.be/) and [Flanders](https://waterinfo.vlaanderen.be/) each show flood status on their websites. Both have open data services for river levels, but no data feed was found for the flood phases themselves.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

@@ -38,7 +38,7 @@ BE-Alert is Belgium's national public warning system. Mayors, governors, and the
 ## Data availability
 - **Is the data free?** Yes
 - **Is the data downloadable?** Yes
-- **Access tier:** Open with registration. The official guide says to email be-alert@nccn.fgov.be for a key before using the live service, but other projects read the RSS list without one.
+- **Access tier:** Open (no account), but the service may only open from some countries (see Notes)
 - **Primary access:**
   - **Active alerts, RSS:** https://publicalerts.be/CapGateway/feed/rss
   - **Active alerts, Atom:** `https://publicalerts.be/CapGateway/feed/atom`
@@ -54,12 +54,12 @@ BE-Alert is Belgium's national public warning system. Mayors, governors, and the
 ---
 
 ## Notes
-- **The live service may not open from outside Europe.** On 23 December 2026, it timed out from Canada and from a second network, while the test service worked. The cause is not known, and the official guides do not mention a regional limit. A public alert project was still receiving its alerts on 22 December.
-- **The live service was not tested.** The details here come from the official guides and the test service.
+- **You may need a connection in Belgium.** On 23 December 2026, the RSS list timed out from Canada but opened through a VPN server in Belgium. Which other countries work was not checked, and the official guides do not mention a limit.
+- **No key was needed for the RSS list.** The official guide still says to email be-alert@nccn.fgov.be for a key before using the live service, so ask for one if you plan to rely on it.
 - **The normal list shows only active alerts.** It is empty when nothing is happening. Add `?activeOnly=false` to include past alerts. On the test service, this made the JSON list about 20 MB.
 - **The test service is not real.** It contains only trial messages, and some are marked `Actual`.
 - **Data feed vs viewer.** https://publicalerts.be/ is the public page.
-- **Checked against live data:** No. The test service was checked on 23 December 2026.
+- **Checked against live data:** 23 December 2026 (the RSS list opened, with no active alerts). The live Atom and JSON lists were not opened. The alert details here come from the official guides and the test service.
 
 ---
 

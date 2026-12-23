@@ -69,6 +69,9 @@ This section is new. Entries are added once each feed has been checked against i
 | [Italian Civil Protection Alerts](./italy/dpc-alerts.md) | Regional alert centres; run by the Dipartimento della Protezione Civile | Italy (floods, landslides, thunderstorms) | GeoJSON / CAP 1.2 XML (ZIP) / shapefile | Open (no account) | CC BY 4.0 |
 | [INGV Earthquakes](./italy/ingv-earthquakes.md) | INGV | Italy and nearby, plus larger events worldwide (earthquakes) | GeoJSON / text / QuakeML | Open (no account) | CC BY 4.0 |
 | [AINEVA Avalanche Bulletins](./italy/aineva-avalanche.md) | Regional avalanche services; run by AINEVA | Six regions of Italy (avalanches) | CAAML v6 (JSON / XML) | Open (no account) | CC BY 4.0 |
+| [KNMI Weather Warnings](./netherlands/knmi-warnings.md) | KNMI | Netherlands (weather) | JSON / CAP 1.2 XML | Open with registration; a shared key works without an account | CC BY 4.0 |
+| [KNMI Earthquakes](./netherlands/knmi-earthquakes.md) | KNMI | Netherlands and nearby, plus the north-eastern Caribbean (earthquakes) | QuakeML / text / CSV / JSON | Open (no account) | CC BY 4.0 |
+| [NL-Alert](./netherlands/nl-alert.md) | Dutch authorities; website made for the Ministry of Justice and Security | Netherlands (all hazards) | JSON | Open (no account) | Not stated |
 | [MET Norway Weather Alerts](./norway/met-alerts.md) | MET Norway | Norway and nearby seas (weather) | CAP 1.2 XML + RSS index / GeoJSON | Open (no account) | NLOD 2.0 and CC BY 4.0 |
 | [NVE Warnings](./norway/nve-warnings.md) | NVE | Norway (floods, landslides, avalanches) | CAP 1.2 XML + RSS index / JSON / XML | Open (no account) | NLOD |
 | [Norwegian National Seismic Network](./norway/nnsn-earthquakes.md) | University of Bergen | Norway and nearby (earthquakes) | Text / QuakeML | Open (no account) | Not stated |
@@ -139,6 +142,7 @@ alerts/
     ireland/        — Met Éireann (weather and marine)
     italy/          — Civil Protection Department (floods, landslides, thunderstorms),
                       INGV (earthquakes), AINEVA (avalanches)
+    netherlands/    — KNMI (weather, earthquakes), NL-Alert (all hazards)
     norway/         — MET Norway (weather), NVE (floods, landslides, avalanches),
                       University of Bergen (earthquakes)
     poland/         — IMGW-PIB (weather, floods, drought), RSO (all hazards),
@@ -192,6 +196,8 @@ These were checked but do not have entries:
 - **Flood forecasts (Ireland)** — Met Éireann launched a public [flood forecast](https://www.met.ie/forecasts/flood-forecast) in December 2026, with four levels for each county. It is published as map images and text, and no data feed was found. The Office of Public Works has open [river levels](https://waterlevel.ie/page/api/), but without flood stages in its live files.
 - **Forest fire danger notices (Ireland)** — the Department of Agriculture issues these as web notices. No data feed was found.
 - **Earthquakes (Ireland)** — the [Irish National Seismic Network](https://www.insn.ie/events/) lists events in web tables. No event data service was found. [BGS](./uk/bgs-earthquakes.md) covers nearby areas.
+- **Flood and storm surge warnings (Netherlands)** — the national water management centre (WMCN) publishes these on [its website](https://waterberichtgeving.rws.nl/). No documented data feed was found.
+- **Wildfire risk (Netherlands)** — the fire service shows a phase for each region on [its website](https://www.brandweer.nl/natuurbrandrisico/). No data feed was found.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---

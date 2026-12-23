@@ -55,6 +55,9 @@ This section is new. Entries are added once each feed has been checked against i
 | [Earthquakes Canada](./canada/nrcan-earthquakes.md) | NRCan | Canada and nearby (earthquakes) | Atom / text / QuakeML | Open (no account) | Not stated |
 | [Avalanche Canada](./canada/avalanche-canada.md) | Avalanche Canada, Parks Canada, Kananaskis, Avalanche Québec | Canada (avalanches) | JSON / GeoJSON | Open (no account) | No open licence; public safety, education, and research use |
 | [Space Weather Canada](./canada/nrcan-space-weather.md) | NRCan | Canada (space weather) | Atom | Open (no account) | Not stated |
+| [FMI Weather Warnings](./finland/fmi-warnings.md) | FMI | Finland and nearby seas (weather, marine) | CAP 1.2 XML + Atom / RSS index | Open (no account) | CC BY 4.0 |
+| [Syke Flood Warnings](./finland/syke-floods.md) | Syke (Flood Centre) | Finland (floods) | CAP 1.2 XML in Atom | Open (no account) | Not stated in the feed; CC BY 4.0 for Syke open data in general |
+| [Institute of Seismology Earthquakes](./finland/helsinki-earthquakes.md) | University of Helsinki | Finland and nearby (earthquakes) | Text columns in HTML / CSV export | Open with restrictions (consult before research or commercial use) | Not stated |
 | [Météo-France Vigilance](./france/meteofrance-vigilance.md) | Météo-France | France, New Caledonia, and French Polynesia (weather, floods, avalanches) | JSON | Open (no account) for files; registration for the API | Licence Ouverte 2.0 |
 | [Météo-France Avalanche Bulletins](./france/meteofrance-avalanche.md) | Météo-France | French Alps, Pyrenees, and Corsica (avalanches) | XML / PDF | Open with registration | Licence Ouverte 2.0 |
 | [Météo des forêts](./france/meteofrance-forest-fire.md) | Météo-France | France (forest fire danger, summer) | CSV / JSON | Open with registration | Licence Ouverte 2.0 |
@@ -140,6 +143,8 @@ alerts/
     belgium/        — RMI (weather), BE-Alert (all hazards), Royal Observatory (earthquakes)
     canada/         — ECCC (weather), Alert Ready (all hazards), NRCan (earthquakes,
                       space weather), Avalanche Canada (avalanches), British Columbia (evacuations)
+    finland/        — FMI (weather and marine), Syke (floods),
+                      University of Helsinki (earthquakes)
     france/         — Météo-France (weather, avalanches, forest fires), Vigicrues (floods),
                       BCSF-Rénass (earthquakes)
     germany/        — DWD (weather), LHP (river floods), Lawinenwarndienst Bayern (avalanches),
@@ -207,6 +212,8 @@ These were checked but do not have entries:
 - **Wildfire risk (Netherlands)** — the fire service shows a phase for each region on [its website](https://www.brandweer.nl/natuurbrandrisico/). No data feed was found.
 - **Flood warnings (Belgium)** — [Wallonia](https://hydrometrie.wallonie.be/) and [Flanders](https://waterinfo.vlaanderen.be/) each show flood status on their websites. Both have open data services for river levels, but no data feed was found for the flood phases themselves.
 - **Earthquakes (Luxembourg)** — the [European Center for Geodynamics and Seismology](https://www.ecgs.lu/seismic-network/) runs the national network, but no earthquake feed was found. The [Belgian feed](./belgium/rob-earthquakes.md) also covers Luxembourg.
+- **Emergency warnings (Finland)** — the national warnings that authorities send to phones, radio, and TV (*vaaratiedote*, FI-Alert). The Emergency Response Centre Agency shows them on [112.fi](https://112.fi/en/) while they are in force. The site's [RSS feed](https://112.fi/en/incident-notifications-archive/-/asset_publisher/fc79J0cu9lDI/rss) is for problems with the 112 emergency number service, not for these warnings. No data feed for the warnings was found.
+- **Avalanche forecasts (Finland)** — FMI publishes these for mountain areas in Lapland and Ruka in winter, on [its website](https://en.ilmatieteenlaitos.fi/avalanche-forecast). The map is an image, and no data feed was found.
 - **Canadian Earthquake Early Warning** — the direct alert stream is only for technical partners registered with Natural Resources Canada. Its public alerts are sent through [Alert Ready](./canada/alert-ready.md).
 
 ---
